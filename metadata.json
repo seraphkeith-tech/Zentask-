@@ -1,0 +1,6 @@
+{
+  "name": "ZenTask",
+  "description": "A minimal, professional task manager with powerful filtering, priorities, and a calendar view.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
